@@ -1,27 +1,25 @@
 import React from 'react';
 import logo from './assets/logo-t.png';
 import sign from './assets/sign-t.png';
-import icImplant from './assets/ic-implant-t.png';
-import icBraces from './assets/ic-braces-t.png';
-import icVeneers from './assets/ic-veneers-t.png';
-import icCrown from './assets/ic-crown-t.png';
-import icRoot from './assets/ic-root-t.png';
-import icFilling from './assets/ic-filling-t.png';
 
 const PHONE = '0100 057 9877';
 const TEL = 'tel:+201000579877';
-const MAIL = 'tawakoldental@gmail.com';
+const WA = 'https://wa.me/201000579877';
 
 const SERVICES = [
-  { ar: 'زراعة الأسنان', note: 'The best solution to replace the missing teeth', ic: icImplant, alt: 'رسم خطي لزرعة سن.' },
-  { ar: 'تقويم الأسنان', note: "let's align your crowded teeth", ic: icBraces, alt: 'رسم خطي لفم بتقويم أسنان.' },
-  { ar: 'الفينير وابتسامة هوليوود', note: 'Veneers will be a great solution for you', ic: icVeneers, alt: 'رسم خطي لأسنان بفينير ونجوم لامعة.' },
-  { ar: 'التيجان والجسور', note: 'protect your teeth with the best zirconia and E-max Crowns', ic: icCrown, alt: 'رسم خطي لتاج وجسر أسنان.' },
-  { ar: 'علاج العصب', note: 'performing RCT using the most recent technologies.', ic: icRoot, alt: 'رسم خطي لسن أثناء علاج العصب.' },
-  { ar: 'الحشوات التجميلية', note: 'Discover high-quality cosmetic dental fillings', ic: icFilling, alt: 'رسم خطي لسن بحشو تجميلي.' },
+  { ar: 'زراعة الأسنان', ds: 'بدائل دائمة وطبيعية المظهر للأسنان، مثبتة مباشرة في الفك لقوة ووظيفة وجمال يدوم مدى الحياة.' },
+  { ar: 'تبييض الأسنان', ds: 'تبييض احترافي يزيل سنوات من الاصفرار في جلسة واحدة، ليمنحك ابتسامة مشرقة ولامعة.' },
+  { ar: 'قشرة البورسلين', ds: 'قشور سيراميك رقيقة ومخصصة تحول شكل وحجم ولون أسنانك لابتسامة تليق بنجوم هوليوود.' },
+  { ar: 'تجميل الأسنان', ds: 'تصميم ابتسامة شاملة يجمع بين الفن والخبرة السريرية لصياغة نتائج جمالية مثالية مصممة خصيصاً لك.' },
+  { ar: 'خلع الأسنان', ds: 'خلع لطيف مع تقليل الألم إلى أدنى حد، يُجرى بتقنية دقيقة ومعايير رعاية لاحقة عالية لشفاء سريع ومريح.' },
+  { ar: 'الفحص الدوري', ds: 'فحوصات وقائية شاملة مع أشعة سينية رقمية وخطط علاجية مخصصة للحفاظ على صحة ابتسامتك مدى الحياة.' },
 ];
 
-const ADDRESS = 'عيادة 117، ميديكال بارك بريميير، خلف المستشفى الجوي التخصصي، القاهرة الجديدة';
+const WHY = [
+  { k: 'تكنولوجيا متقدمة', v: 'أحدث أجهزة التصوير الرقمي والعلاج تضمن رعاية خالية من الألم ودقيقة وفعّالة.' },
+  { k: 'بيئة خالية من القلق', v: 'بيئة عيادة هادئة وفاخرة مصممة لتخفيف القلق وجعل كل زيارة تجربة ممتعة حقاً.' },
+  { k: 'سياسة الانتظار الصفري', v: 'وقتك ثمين. تبدأ المواعيد في الوقت المحدد — في كل مرة، دون استثناء.' },
+];
 
 export function App() {
   return (
@@ -30,21 +28,21 @@ export function App() {
         <img className="lg" src={logo} alt="شعار عيادة توكول للأسنان." />
         <div className="rt">
           <a className="ph lat" href={TEL}>{PHONE}</a>
-          <a className="book" href={TEL}>احجز</a>
+          <a className="book" href={WA}>احجز</a>
         </div>
       </header>
 
       <section className="hero">
         <div className="hero-top">
           <div>
-            <p className="eyebrow"><i aria-hidden="true" />عيادة أسنان — القاهرة الجديدة</p>
+            <p className="eyebrow"><i aria-hidden="true" />عيادة أسنان — القاهرة</p>
             <h1>
               <span className="l1">توكول</span>
               <span className="l2">دنتال</span>
             </h1>
             <p className="doc">د. عبد الرحمن توكول</p>
           </div>
-          <p className="tag">One More Reason to Smile</p>
+          <p className="tag">دقة. وعناية.</p>
         </div>
 
         <dl className="strip">
@@ -53,16 +51,16 @@ export function App() {
             <dd><a className="lat tel" href={TEL}>{PHONE}</a></dd>
           </div>
           <div className="s">
-            <dt>المواعيد</dt>
-            <dd>من السبت إلى الثلاثاء<br />من 12 ظهرًا إلى 10 مساءً</dd>
+            <dt>الفرع الرئيسي</dt>
+            <dd>مفتوح يومياً ما عدا الجمعة<br />من 8 ص إلى 1 ص</dd>
           </div>
           <div className="s">
-            <dt>العنوان</dt>
-            <dd>{ADDRESS}</dd>
+            <dt>الفرع الثاني</dt>
+            <dd>مفتوح الأحد والخميس فقط<br />من 8 ص إلى 1 ص</dd>
           </div>
           <div className="s">
-            <dt>ملاحظة</dt>
-            <dd>الزيارة بموعد مسبق فقط.</dd>
+            <dt>واتساب</dt>
+            <dd>راسلنا على واتساب لجدولة زيارتك.</dd>
           </div>
         </dl>
       </section>
@@ -76,10 +74,9 @@ export function App() {
         <ol className="grid">
           {SERVICES.map((s, i) => (
             <li className="cell" key={s.ar}>
-              <img className="ic" src={s.ic} alt={s.alt} />
               <span className="ix">{String(i + 1).padStart(2, '0')}</span>
               <span className="nm">{s.ar}</span>
-              <span className="en">{s.note}</span>
+              <span className="ds">{s.ds}</span>
             </li>
           ))}
         </ol>
@@ -89,24 +86,18 @@ export function App() {
         <div className="bio-t">
           <h2>عن الطبيب</h2>
           <p>
-            د. عبد الرحمن توكول متخصص في زراعة الأسنان والفينير، وحاصل على ماجستير من جامعة القاهرة
-            في التركيبات الثابتة. بخبرة أكثر من عشرين سنة، هدفه إنه يقدّم لك الرعاية اللي تستحقها.
+            بقيادة د. عبدالرحمن توكول، متخصص تُحدد دقته وفنه معيار رعاية الأسنان في مصر. كل إجراء في
+            توكول يُنفَّذ بدقة عالمية، باستخدام أرقى المواد المتاحة.
           </p>
           <img className="sig" src={sign} alt="توقيع د. عبد الرحمن توكول." />
         </div>
         <dl className="facts">
-          <div className="f">
-            <dt>الخبرة</dt>
-            <dd>أكثر من 20 سنة</dd>
-          </div>
-          <div className="f">
-            <dt>الشهادة</dt>
-            <dd>ماجستير التركيبات الثابتة — جامعة القاهرة</dd>
-          </div>
-          <div className="f">
-            <dt>التخصص</dt>
-            <dd>زراعة الأسنان والفينير</dd>
-          </div>
+          {WHY.map((w) => (
+            <div className="f" key={w.k}>
+              <dt>{w.k}</dt>
+              <dd>{w.v}</dd>
+            </div>
+          ))}
         </dl>
       </section>
 
@@ -115,26 +106,30 @@ export function App() {
           <div className="l">
             <p className="ck">للحجز والاستفسار</p>
             <a className="big lat" href={TEL}>{PHONE}</a>
-            <p className="note">الزيارة بموعد مسبق فقط.</p>
+            <p className="note">أو راسلنا على واتساب وسنرد في دقائق.</p>
           </div>
           <div className="r">
             <p className="pair">
-              <span className="ck">البريد</span>
-              <a className="lat" href={`mailto:${MAIL}`}>{MAIL}</a>
+              <span className="ck">واتساب</span>
+              <a href={WA} rel="noopener">محادثة الحجز</a>
             </p>
             <p className="pair">
-              <span className="ck">العنوان</span>
-              <span>{ADDRESS}</span>
+              <span className="ck">الفروع</span>
+              <span>الفرع الرئيسي، والفرع الثاني — القاهرة</span>
+            </p>
+            <p className="pair">
+              <span className="ck">المواعيد</span>
+              <span>الرئيسي يومياً ما عدا الجمعة · الثاني الأحد والخميس · 8 ص – 1 ص</span>
             </p>
           </div>
         </div>
       </section>
 
       <footer className="ft">
-        <p className="fn">عيادة توكول للأسنان — د. عبد الرحمن توكول</p>
+        <p className="fn">عيادة توكول دنتال — د. عبد الرحمن توكول</p>
         <p>
-          صفحة عرض غير رسمية لتصميم مقترح، وليست الموقع الرسمي. البيانات والخدمات والشعار والتوقيع
-          من موقع العيادة.
+          صفحة عرض غير رسمية لتصميم مقترح، وليست الموقع الرسمي. البيانات والخدمات من موقع العيادة
+          الحالي tawakoldentalclinic.com، والشعار والتوقيع من ملفات العيادة.
         </p>
       </footer>
     </div>
