@@ -13,13 +13,15 @@ const TEL = 'tel:+201000579877';
 const MAIL = 'tawakoldental@gmail.com';
 
 const SERVICES = [
-  { ar: 'زراعة الأسنان', en: 'Dental Implant', note: 'The best solution to replace the missing teeth', ic: icImplant, alt: 'رسم خطي لزرعة سن.' },
-  { ar: 'تقويم الأسنان', en: 'Orthodontics', note: "let's align your crowded teeth", ic: icBraces, alt: 'رسم خطي لفم بتقويم أسنان.' },
-  { ar: 'الفينير وابتسامة هوليوود', en: 'Veneers & Hollywood smile', note: 'Veneers will be a great solution for you', ic: icVeneers, alt: 'رسم خطي لأسنان بفينير ونجوم لامعة.' },
-  { ar: 'التيجان والجسور', en: 'Crown & Bridge', note: 'protect your teeth with the best zirconia and E-max Crowns', ic: icCrown, alt: 'رسم خطي لتاج وجسر أسنان.' },
-  { ar: 'علاج العصب', en: 'Root Canal Treatment', note: 'performing RCT using the most recent technologies.', ic: icRoot, alt: 'رسم خطي لسن أثناء علاج العصب.' },
-  { ar: 'الحشوات التجميلية', en: 'Cosmetic Dental Fillings', note: 'Discover high-quality cosmetic dental fillings', ic: icFilling, alt: 'رسم خطي لسن بحشو تجميلي.' },
+  { ar: 'زراعة الأسنان', note: 'The best solution to replace the missing teeth', ic: icImplant, alt: 'رسم خطي لزرعة سن.' },
+  { ar: 'تقويم الأسنان', note: "let's align your crowded teeth", ic: icBraces, alt: 'رسم خطي لفم بتقويم أسنان.' },
+  { ar: 'الفينير وابتسامة هوليوود', note: 'Veneers will be a great solution for you', ic: icVeneers, alt: 'رسم خطي لأسنان بفينير ونجوم لامعة.' },
+  { ar: 'التيجان والجسور', note: 'protect your teeth with the best zirconia and E-max Crowns', ic: icCrown, alt: 'رسم خطي لتاج وجسر أسنان.' },
+  { ar: 'علاج العصب', note: 'performing RCT using the most recent technologies.', ic: icRoot, alt: 'رسم خطي لسن أثناء علاج العصب.' },
+  { ar: 'الحشوات التجميلية', note: 'Discover high-quality cosmetic dental fillings', ic: icFilling, alt: 'رسم خطي لسن بحشو تجميلي.' },
 ];
+
+const ADDRESS = 'عيادة 117، ميديكال بارك بريميير، خلف المستشفى الجوي التخصصي، القاهرة الجديدة';
 
 export function App() {
   return (
@@ -33,34 +35,36 @@ export function App() {
       </header>
 
       <section className="hero">
-        <div className="hero-m">
-          <p className="eyebrow"><i aria-hidden="true" />عيادة أسنان — القاهرة الجديدة</p>
-          <h1>
-            <span className="l1">توكول</span>
-            <span className="l2">للأسنان</span>
-          </h1>
-          <p className="doc">د. عبد الرحمن توكول</p>
+        <div className="hero-top">
+          <div>
+            <p className="eyebrow"><i aria-hidden="true" />عيادة أسنان — القاهرة الجديدة</p>
+            <h1>
+              <span className="l1">توكول</span>
+              <span className="l2">للأسنان</span>
+            </h1>
+            <p className="doc">د. عبد الرحمن توكول</p>
+          </div>
           <p className="tag">One More Reason to Smile</p>
         </div>
 
-        <div className="plate">
-          <div className="it">
-            <p className="k">الحجز</p>
-            <a className="tel lat" href={TEL}>{PHONE}</a>
+        <dl className="strip">
+          <div className="s">
+            <dt>الحجز</dt>
+            <dd><a className="lat tel" href={TEL}>{PHONE}</a></dd>
           </div>
-          <div className="it">
-            <p className="k">المواعيد</p>
-            <p className="v">من السبت إلى الثلاثاء<br />12 ظهرًا – 10 مساءً</p>
+          <div className="s">
+            <dt>المواعيد</dt>
+            <dd>من السبت إلى الثلاثاء<br />من 12 ظهرًا إلى 10 مساءً</dd>
           </div>
-          <div className="it">
-            <p className="k">العنوان</p>
-            <p className="v">عيادة 117، ميديكال بارك بريميير، خلف المستشفى الجوي التخصصي، القاهرة الجديدة</p>
+          <div className="s">
+            <dt>العنوان</dt>
+            <dd>{ADDRESS}</dd>
           </div>
-          <div className="it">
-            <p className="k">ملاحظة</p>
-            <p className="v">الزيارة بموعد مسبق فقط.</p>
+          <div className="s">
+            <dt>ملاحظة</dt>
+            <dd>الزيارة بموعد مسبق فقط.</dd>
           </div>
-        </div>
+        </dl>
       </section>
 
       <section className="svc">
@@ -71,7 +75,7 @@ export function App() {
         </div>
         <ol className="grid">
           {SERVICES.map((s, i) => (
-            <li className="cell" key={s.en}>
+            <li className="cell" key={s.ar}>
               <img className="ic" src={s.ic} alt={s.alt} />
               <span className="ix">{String(i + 1).padStart(2, '0')}</span>
               <span className="nm">{s.ar}</span>
@@ -82,7 +86,7 @@ export function App() {
       </section>
 
       <section className="bio">
-        <div>
+        <div className="bio-t">
           <h2>عن الطبيب</h2>
           <p>
             د. عبد الرحمن توكول متخصص في زراعة الأسنان والفينير، وحاصل على ماجستير من جامعة القاهرة
@@ -92,36 +96,36 @@ export function App() {
         </div>
         <dl className="facts">
           <div className="f">
-            <dt className="fk">الخبرة</dt>
-            <dd className="fv">أكثر من 20 سنة</dd>
+            <dt>الخبرة</dt>
+            <dd>أكثر من 20 سنة</dd>
           </div>
           <div className="f">
-            <dt className="fk">الشهادة</dt>
-            <dd className="fv">ماجستير التركيبات الثابتة — جامعة القاهرة</dd>
+            <dt>الشهادة</dt>
+            <dd>ماجستير التركيبات الثابتة — جامعة القاهرة</dd>
           </div>
           <div className="f">
-            <dt className="fk">التخصص</dt>
-            <dd className="fv">زراعة الأسنان والفينير</dd>
+            <dt>التخصص</dt>
+            <dd>زراعة الأسنان والفينير</dd>
           </div>
         </dl>
       </section>
 
-      <section className="ct">
-        <div className="box">
-          <div className="c">
-            <p className="ck">العنوان</p>
-            <p className="cv">عيادة 117، ميديكال بارك بريميير،<br />خلف المستشفى الجوي التخصصي،<br />القاهرة الجديدة</p>
+      <section className="close">
+        <div className="close-in">
+          <div className="l">
+            <p className="ck">للحجز والاستفسار</p>
+            <a className="big lat" href={TEL}>{PHONE}</a>
+            <p className="note">الزيارة بموعد مسبق فقط.</p>
           </div>
-          <div className="c">
-            <p className="ck">الهاتف</p>
-            <p className="cv"><a className="lat" href={TEL}>{PHONE}</a></p>
-            <p className="ck" style={{ marginTop: '12px' }}>البريد</p>
-            <p className="cv small"><a className="lat" href={`mailto:${MAIL}`}>{MAIL}</a></p>
-          </div>
-          <div className="c">
-            <p className="ck">المواعيد</p>
-            <p className="cv">من السبت إلى الثلاثاء<br />12 ظهرًا – 10 مساءً</p>
-            <p className="note">بموعد مسبق فقط.</p>
+          <div className="r">
+            <p className="pair">
+              <span className="ck">البريد</span>
+              <a className="lat" href={`mailto:${MAIL}`}>{MAIL}</a>
+            </p>
+            <p className="pair">
+              <span className="ck">العنوان</span>
+              <span>{ADDRESS}</span>
+            </p>
           </div>
         </div>
       </section>
