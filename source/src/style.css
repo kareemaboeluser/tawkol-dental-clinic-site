@@ -31,8 +31,8 @@ ol,ul{list-style:none}
 .hd .book{font-size:14px;font-weight:700;color:#fff;background:var(--teal);padding:8px 18px;border-radius:2px}
 
 /* hero */
-.hero{padding:clamp(30px,6vh,72px) var(--pad) 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;min-height:clamp(560px,84vh,820px)}
-.hero-top{display:flex;align-items:flex-end;justify-content:space-between;gap:clamp(20px,4vw,60px);flex:1;flex-wrap:wrap}
+.hero{padding:clamp(24px,4.5vh,56px) var(--pad) 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;min-height:clamp(500px,74vh,700px)}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:clamp(20px,4vw,60px);flex:1;flex-wrap:wrap}
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:13.5px;font-weight:700;color:var(--teal)}
 .eyebrow i{display:block;width:52px;height:1px;background:var(--teal);opacity:.5}
 h1{font-family:"ElMessiri",serif;font-weight:700;color:var(--ink);letter-spacing:0;line-height:1;margin-top:clamp(12px,2.2vh,24px)}

@@ -40,7 +40,7 @@ export function App() {
             <p className="eyebrow"><i aria-hidden="true" />عيادة أسنان — القاهرة الجديدة</p>
             <h1>
               <span className="l1">توكول</span>
-              <span className="l2">للأسنان</span>
+              <span className="l2">دنتال</span>
             </h1>
             <p className="doc">د. عبد الرحمن توكول</p>
           </div>
