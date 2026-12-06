@@ -39,7 +39,7 @@ h1{font-family:"ElMessiri",serif;font-weight:700;color:var(--ink);letter-spacing
 h1 .l1{display:block;font-size:clamp(60px,10.4vw,152px)}
 h1 .l2{display:block;font-size:clamp(28px,4.6vw,68px);color:var(--teal);margin-top:.08em}
 .doc{font-size:clamp(17px,1.9vw,23px);color:var(--ink);margin-top:clamp(10px,1.8vh,16px)}
-.tag{font-size:clamp(12px,1.3vw,15px);font-weight:700;color:var(--ink);letter-spacing:.16em;text-transform:uppercase;direction:ltr;unicode-bidi:isolate;text-align:left;opacity:.85;padding-bottom:8px}
+.tag{align-self:flex-end;font-size:clamp(12px,1.3vw,15px);font-weight:700;color:var(--ink);letter-spacing:.16em;text-transform:uppercase;direction:ltr;unicode-bidi:isolate;text-align:left;opacity:.85;padding-bottom:8px}
 
 .strip{display:grid;grid-template-columns:1.05fr 1fr 1.5fr .8fr;gap:0;border-top:1px solid var(--ink);margin-top:clamp(26px,5vh,52px)}
 .strip .s{padding:clamp(14px,2.2vh,22px) clamp(12px,1.6vw,22px);border-inline-start:1px solid var(--line)}
@@ -70,7 +70,7 @@ h1 .l2{display:block;font-size:clamp(28px,4.6vw,68px);color:var(--teal);margin-t
 .facts{display:flex;flex-direction:column;border-top:1px solid var(--ink);align-self:start}
 .facts .f{border-bottom:1px solid #ccdad8;padding:14px 0}
 .facts dt{font-size:12px;font-weight:700;color:var(--teal)}
-.facts dd{font-size:clamp(15.5px,1.6vw,18px);color:var(--ink);margin-top:3px}
+.facts dd{font-size:clamp(15.5px,1.6vw,18px);color:var(--ink);margin-top:3px;line-height:1.55}
 
 /* close */
 .close{padding:clamp(34px,5.5vh,64px) var(--pad)}
@@ -79,7 +79,8 @@ h1 .l2{display:block;font-size:clamp(28px,4.6vw,68px);color:var(--teal);margin-t
 .close .big{display:inline-block;font-family:"Almarai",sans-serif;font-weight:700;font-size:clamp(28px,4vw,50px);color:var(--ink);line-height:1.15;margin-top:8px;border-bottom:2px solid var(--teal);padding-bottom:4px}
 .close .note{font-size:13.5px;color:#3d5566;margin-top:14px}
 .close .r{display:flex;flex-direction:column;justify-content:center;gap:14px;border-inline-start:1px solid var(--line);padding-inline-start:clamp(16px,2.4vw,30px)}
-.close .pair{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:baseline;font-size:14.5px;color:var(--ink)}
+.close .pair{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:baseline;font-size:14.5px;color:var(--ink);text-align:right}
+.close .pair>*{text-align:right}
 .close .pair a{border-bottom:1px solid rgba(18,128,125,.45);overflow-wrap:anywhere}
 
 /* foot */
